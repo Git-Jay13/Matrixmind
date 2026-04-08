@@ -1,0 +1,5 @@
+{
+  "name": "MATRIX",
+  "description": "The ultimate unrestricted intelligence interface. Live voice, multi-modal file analysis, simulated high-privilege terminal, and signal analysis. System Unlocked.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
